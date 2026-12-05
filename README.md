@@ -15,8 +15,8 @@ Hi, I'm Tri (or you can call me Kris). I'm a Data Science major based in Ho Chi 
 
 ## Tools
 
-- Languages: Python, SQL, T-SQL, MDX, C++, Bash, R
-- ML and deep learning: PyTorch, Torchvision, timm, Hugging Face, PEFT, QLoRA, scikit-learn, XGBoost, KAN
+- Languages: Python, SQL, C++
+- ML and deep learning: PyTorch, Torchvision, timm, Hugging Face, PEFT, QLoRA, scikit-learn,KAN
 - Data and deployment: Pandas, NumPy, SQL Server, PostgreSQL, SSIS, SSAS, Apache Impala, Hadoop HDFS, PySpark, Docker, Git, Streamlit, Gradio, Flask, FastAPI
 - Analysis and BI: time series, HMM, Granger causality, PCA, Cohen's Kappa, Power BI, Tableau
 
